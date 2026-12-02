@@ -20,9 +20,10 @@
 
         .kotak2 {
             background-color: green;
-            position: relative;
-            top: 20px;
+            width: 80px
+            position: fixed;
             left: 20px;
+            bottom: 20px;
         }
         
         .kotak3 {
@@ -31,12 +32,38 @@
             top: 20px;
             left: 20px;
         }
+
+        .pembungkus {
+            width: 300px;
+            height: 500px;
+            position: absolute;
+            border: 10px solid green;
+            margin: 30px auto
+        }
+
+        .dark-bg {
+            position: fixed;
+            
+        }
+
+        .white-box {
+            
+        }
+
+        .tombol-x {
+            width: 20px;
+            hight: 20px
+        }
     </style>
 </head>
 <body>
     <h1>Perkotakan</h1>
+    <div class="pembungkus"></div>
     <div class="kotak kotak1">kotak 1</div>
     <div class="kotak kotak2">kotak 2</div>
     <div class="kotak kotak3">kotak 3</div>
+    <div class="dark-bg"></div>
+    <div class="white-box"></div>
+    <div class="tombol-x"></div>
 </body>
 </html>
